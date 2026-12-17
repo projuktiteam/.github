@@ -41,12 +41,10 @@ Projukti Team Limited creates professional, Bengali-language learning for people
 
 ## At a glance
 
-| | |
-|---|---|
-| Learners | 6,000+ students |
-| Headquarters | London, England |
-| Teams | London and Dhaka |
-| Industry | E-learning |
+- **Learners:** 6,000+ students
+- **Headquarters:** London, England
+- **Teams:** London and Dhaka
+- **Industry:** E-learning
 
 ## Contact
 
